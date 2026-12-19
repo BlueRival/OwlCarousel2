@@ -1,3 +1,7 @@
+> **No longer maintained.** BlueRival no longer works on this project. It stays here for reference: it gets no fixes, no security updates and no new releases. BlueRival's maintained open-source projects are at https://bluerival.com/oss.
+>
+> This repository is BlueRival's fork of [OwlCarousel2/OwlCarousel2](https://github.com/OwlCarousel2/OwlCarousel2). Look there for the project itself.
+
 # OwlCarousel2 is currently being transferred to a new owner
 
 Stay tuned while the new owner sorts through some stuff. (Oh, hi, I'm [David](https://github.com/daviddeutsch)!)
